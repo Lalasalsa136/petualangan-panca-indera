@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Petualangan Panca Indera</title>
+<style>
+@font-face{font-family:Poppins;font-weight:500;font-display:swap;src:url(data:font/woff;base64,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) format("woff")}
+@font-face{font-family:Poppins;font-weight:700;font-display:swap;src:url(data:font/woff;base64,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) format("woff")}
+
+:root{--langit:#4fb8ea;--langit-tua:#14608c;--langit-muda:#e3f5fd;--putih:#fff;--kuning:#fff1b8;--mint:#c9f2e1;--peach:#ffddcb;--teks:#1f3a4d;--hijau:#1f8a5b;--merah:#c0492f}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:Poppins,Nunito,"Segoe UI",system-ui,sans-serif;font-weight:500;color:var(--teks);background:linear-gradient(#bfe7fa,#eefaff 45%,#fff) fixed;min-height:100vh;line-height:1.55;font-size:16px}
+h1,h2,h3{line-height:1.25;margin:0 0 .5em;color:var(--langit-tua)}
+h2{font-size:clamp(1.35rem,4vw,1.9rem)}h3{font-size:1.1rem}
+p{margin:.3em 0 .8em}
+.wrap{max-width:1000px;margin:0 auto;padding:14px 14px 40px}
+header{display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:12px}
+header[hidden]{display:none}
+.stars{background:var(--kuning);border-radius:99px;padding:6px 16px;font-weight:700}
+button{font:inherit;font-weight:700;color:var(--teks);cursor:pointer;border:0;border-radius:16px;padding:12px 18px;min-height:48px;background:var(--putih);box-shadow:0 4px 0 #b9d9ea}
+button:hover:not(:disabled){filter:brightness(1.03);transform:translateY(-1px)}
+button:active:not(:disabled){transform:translateY(2px);box-shadow:0 2px 0 #b9d9ea}
+button:disabled{cursor:default}
+button:focus-visible,button:focus-visible{outline-offset:2px}
+[data-part]:focus{outline:none}
+[data-part]:focus-visible .pin circle{stroke:#f29f05;stroke-width:5}
+.utama{background:#ffd54a;box-shadow:0 5px 0 #d9a400;font-size:1.1rem;padding:14px 28px}
+.utama:active:not(:disabled){box-shadow:0 2px 0 #d9a400}
+.card{background:var(--putih);border-radius:24px;padding:clamp(16px,3vw,28px);box-shadow:0 8px 24px rgba(30,110,160,.12);margin-bottom:14px}
+.tengah{text-align:center}
+.baris{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:14px}
+.hero h1{font-size:clamp(1.9rem,7vw,3.2rem);margin:.15em 0}
+.label{display:inline-block;background:var(--mint);border-radius:99px;padding:4px 16px;font-weight:700;font-size:.9rem}
+.tagline{font-size:clamp(1rem,3vw,1.2rem)}
+.hero svg{width:100%;max-width:640px;height:auto}
+.tujuan{list-style:none;padding:0;counter-reset:t}
+.tujuan li{counter-increment:t;display:flex;gap:12px;align-items:center;border-radius:16px;padding:12px 14px;margin-bottom:10px;background:var(--langit-muda)}
+.tujuan li:nth-child(2){background:var(--mint)}.tujuan li:nth-child(3){background:var(--kuning)}.tujuan li:nth-child(4){background:var(--peach)}
+.tujuan li::before{content:counter(t);flex:none;width:36px;height:36px;border-radius:50%;background:#fff;display:grid;place-items:center;font-weight:700}
+.peta{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px}
+.misi{display:flex;flex-direction:column;align-items:center;gap:4px;padding:18px 10px;border-radius:24px}
+.misi .ikon{font-size:3.2rem;line-height:1.2}
+.misi small{font-weight:500}
+.misi .status{font-size:.8rem;background:#fff;border-radius:99px;padding:2px 12px;margin-top:6px}
+.langkah{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:12px}
+.langkah button{padding:8px 4px;font-size:.85rem;border-radius:14px}
+@media(max-width:520px){.langkah{grid-template-columns:1fr 1fr}}
+.langkah button[aria-current="step"]{background:var(--langit-tua);color:#fff}
+.jelajah{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:16px;align-items:start}
+@media(max-width:760px){.jelajah{grid-template-columns:minmax(0,1fr)}}
+.gambar{background:var(--langit-muda);border-radius:20px;padding:6px}
+.gambar svg{width:100%;height:auto;display:block;font-family:inherit}
+[data-part]{cursor:pointer}
+[data-part]:hover .bagian{filter:brightness(1.1)}
+[data-part].aktif .bagian{filter:drop-shadow(0 0 3px #ff7a00) drop-shadow(0 0 3px #ff7a00)}
+.pin circle{fill:#fff;stroke:var(--langit-tua);stroke-width:2}
+.pin text{font-size:12px;font-weight:700;fill:var(--langit-tua);text-anchor:middle}
+.pin line{stroke:var(--langit-tua);stroke-width:1.2}
+.aktif .pin circle{fill:#ff8a1f;stroke:#a34e00}.aktif .pin text{fill:#222}
+.info{background:var(--kuning);border-radius:20px;padding:16px;min-height:130px}
+.info h3{margin-bottom:.3em}.info p{margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chips button{font-size:.86rem;padding:8px 12px;min-height:44px;background:var(--langit-muda)}
+.chips button.dilihat{background:var(--mint)}
+.chips button.aktif{background:#ffc078}
+.hitung{font-size:.9rem;margin-top:10px}
+.dua{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}
+.kotak{border-radius:20px;padding:16px;background:var(--mint)}
+.kotak.p{background:var(--peach)}.kotak.k{background:var(--kuning)}
+.kotak ul{margin:0;padding-left:20px}.kotak li{margin-bottom:6px}
+.pilihan{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:12px}
+.pilihan button{background:var(--langit-muda)}
+.pilihan button.benar,.pasang button.benar{background:var(--mint);outline:3px solid var(--hijau)}
+.pilihan button.salah,.pasang button.salah{background:var(--peach);outline:3px solid var(--merah)}
+.umpan{border-radius:16px;padding:12px 16px;margin-top:14px;background:var(--mint)}
+.umpan.s{background:var(--peach)}
+.umpan:empty{display:none}
+.soal{font-size:1.12rem;font-weight:700}
+.besar{font-size:3.6rem;line-height:1.3;text-align:center}
+.grid-mata{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;max-width:360px;margin:12px auto}
+.grid-mata button{font-size:2rem;padding:8px 0}
+.pasang{display:grid;grid-template-columns:1fr 1fr;gap:10px 18px;margin-top:12px}
+.pasang>div{display:flex;flex-direction:column;gap:10px}
+.pasang button{min-height:68px;background:var(--langit-muda);padding:8px}
+.pasang button .e{display:block;font-size:2rem;line-height:1.3}
+.pasang button.pilih{background:#ffc078}
+.bar{height:12px;background:var(--langit-muda);border-radius:9px;overflow:hidden;margin-bottom:14px}
+.bar i{display:block;height:100%;background:var(--langit)}
+input{font:inherit;padding:12px 14px;border-radius:14px;border:2px solid var(--langit);width:100%;max-width:320px;text-align:center;color:var(--teks);background:#fff}
+.sertifikat{border:6px double #d9a400;border-radius:20px;padding:20px;background:#fffdf3;margin-top:16px}
+.nama{font-size:1.6rem;font-weight:700;overflow-wrap:anywhere}
+.catatan{font-size:.85rem;opacity:.85}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;transform:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header id="atas" hidden>
+  <button data-go="peta">🗺️ Peta</button>
+  <span class="stars" id="bintang" aria-live="polite"></span>
+  <button data-go="awal">🏠 Awal</button>
+</header>
+<main id="layar"></main>
+</div>
+<script>
+/* Ilustrasi anatomi (SVG buatan sendiri). viewBox 400 x 320 */
+const pin=(n,x,y,tx,ty)=>`<g class="pin">${tx!==undefined?`<line x1="${x}" y1="${y}" x2="${tx}" y2="${ty}"/><circle cx="${tx}" cy="${ty}" r="2" style="fill:#14608c"/>`:''}<circle cx="${x}" cy="${y}" r="11"/><text x="${x}" y="${y+4}">${n}</text></g>`;
+const P=(id,isi)=>`<g data-part="${id}" tabindex="0" role="button">${isi}</g>`;
+const svg=(judul,isi)=>`<svg viewBox="0 0 400 320" role="group" aria-label="${judul}">${isi}</svg>`;
+const tulis=(x,y,t,a='middle')=>`<text x="${x}" y="${y}" font-size="11" font-weight="700" fill="#14608c" text-anchor="${a}">${t}</text>`;
+
+const ART={};
+
+ART.mataDepan=()=>{
+ const mata='M70 180 Q200 82 330 180 Q200 262 70 180Z';
+ let bulu='';
+ for(let i=1;i<16;i++){const t=i/16,x=(1-t)*(1-t)*70+2*(1-t)*t*200+t*t*330,y=(1-t)*(1-t)*180+2*(1-t)*t*82+t*t*180;
+   bulu+=`M${x} ${y} q${(x-200)*.08} -16 ${(x-200)*.2} -24 `;}
+ return svg('Mata tampak depan',
+ `<rect x="14" y="14" width="372" height="292" rx="60" fill="#f6cba8"/>
+ ${P('alis',`<path class="bagian" d="M68 96 Q190 20 336 82 Q335 94 322 94 Q196 52 80 112 Q66 110 68 96Z" fill="#5a3825"/>${pin(1,200,36,200,62)}`)}
+ ${P('sklera',`<path class="bagian" d="${mata}" fill="#fff"/>`)}
+ <clipPath id="cm"><path d="${mata}"/></clipPath>
+ <g clip-path="url(#cm)">
+  ${P('iris',`<circle class="bagian" cx="200" cy="175" r="46" fill="#8a5a2b" stroke="#4d2f14" stroke-width="3"/>`)}
+  ${P('pupil',`<circle class="bagian" cx="200" cy="175" r="19" fill="#111"/><circle cx="209" cy="165" r="6" fill="#fff"/>`)}
+ </g>
+ ${P('kelopak',`<path class="bagian" d="M70 180 Q200 82 330 180 Q318 130 270 112 Q200 88 130 112 Q86 134 70 180Z" fill="#e9a985" stroke="#b9765a" stroke-width="2"/>
+   <path d="M70 180 Q200 262 330 180" fill="none" stroke="#b9765a" stroke-width="5"/>${pin(2,48,138,112,132)}`)}
+ ${P('bulu',`<path class="bagian" d="${bulu}" fill="none" stroke="#2b1a10" stroke-width="3.5" stroke-linecap="round"/>${pin(3,357,127,305,141)}`)}
+ <g data-part="sklera">${pin(4,50,228,112,185)}</g>
+ <g data-part="iris">${pin(5,350,235,238,192)}</g>
+ <g data-part="pupil">${pin(6,200,272,200,186)}</g>`);
+};
+
+ART.mataDalam=()=>svg('Penampang bola mata dilihat dari samping',
+ `<circle cx="190" cy="160" r="112" fill="#dff3ff"/>
+ ${P('saraf',`<path class="bagian" d="M286 168 Q330 172 388 196 L376 232 Q326 204 276 205Z" fill="#f6d04d" stroke="#b58a00" stroke-width="2"/><path d="M290 180 Q335 188 380 208 M286 192 Q330 200 376 220" stroke="#b58a00" fill="none"/>${pin(5,362,272,345,206)}`)}
+ ${P('sklera',`<path class="bagian" d="M93.5 94 A117 117 0 1 1 93.5 226" fill="none" stroke="#fff" stroke-width="17"/><path d="M86.5 89 A125.5 125.5 0 1 1 86.5 231 M100.5 99 A108.5 108.5 0 1 1 100.5 221" fill="none" stroke="#8aa9bb" stroke-width="1.5"/>${pin(1,222,18,214,46)}`)}
+ ${P('koroid',`<path class="bagian" d="M103.5 101 A105 105 0 1 1 103.5 219" fill="none" stroke="#a8433b" stroke-width="8"/>${pin(2,345,40,265,86)}`)}
+ ${P('retina',`<path class="bagian" d="M110 105.5 A97 97 0 1 1 110 214.5" fill="none" stroke="#ff9f43" stroke-width="8"/>${pin(3,372,102,283,134)}`)}
+ ${P('kornea',`<path class="bagian" d="M93 96 Q36 160 93 224" fill="#bfe6fb" fill-opacity=".7" stroke="#2b8fc4" stroke-width="5"/>${pin(6,30,66,70,134)}`)}
+ <path class="bagian" d="M96 100 L108 136 M96 220 L108 184" stroke="#8a5a2b" stroke-width="10" stroke-linecap="round"/>
+ ${P('lensa',`<ellipse class="bagian" cx="116" cy="160" rx="17" ry="34" fill="#9ed8f7" stroke="#14608c" stroke-width="3"/>${pin(4,42,268,111,184)}`)}
+ <path d="M12 160 H98 M134 160 L278 160" stroke="#f2b705" stroke-width="2" stroke-dasharray="5 5" fill="none" pointer-events="none"/>
+ ${tulis(14,152,'cahaya ➜','start')}${tulis(60,308,'depan mata')}${tulis(300,308,'belakang mata')}`);
+
+ART.telinga=()=>svg('Penampang telinga',
+ `<rect x="6" y="40" width="388" height="250" rx="40" fill="#fbe3d2"/>
+ ${P('daun',`<path class="bagian" d="M104 62 C48 40 14 92 24 152 C32 206 52 220 58 250 C66 292 108 282 108 244 C108 222 122 214 128 196 L128 150 C142 118 138 76 104 62Z" fill="#f2b48d" stroke="#b9765a" stroke-width="3"/><path d="M96 88 C62 78 44 112 50 150 C54 178 72 186 76 214 M98 108 C76 108 68 130 76 150 C84 166 104 150 112 166" fill="none" stroke="#b9765a" stroke-width="5" stroke-linecap="round"/>${pin(1,38,40,60,82)}`)}
+ ${P('liang',`<path class="bagian" d="M104 158 C140 150 170 168 214 150 L226 196 C180 212 148 190 108 194Z" fill="#c9785c" stroke="#8d4b36" stroke-width="2"/>${pin(2,150,266,160,182)}`)}
+ ${P('gendang',`<ellipse class="bagian" cx="221" cy="173" rx="7" ry="28" transform="rotate(-14 221 173)" fill="#ffe08a" stroke="#a87b00" stroke-width="3"/>${pin(3,206,266,222,197)}`)}
+ <path d="M228 135 L274 128 L284 196 L236 204Z" fill="#fff4ea"/>
+ ${P('tulang',`<g class="bagian" fill="#fff" stroke="#6d6250" stroke-width="2.5" stroke-linejoin="round"><path d="M226 170 L236 148 Q238 136 248 139 Q256 145 247 153 L233 174Z"/><path d="M248 139 Q264 136 262 152 L256 172 L250 168 L253 154Z"/><path d="M255 170 L272 160 M255 170 L274 176 M273 157 L276 179" fill="none" stroke-width="4"/></g>${pin(4,210,68,246,142)}`)}
+ <g fill="none" stroke="#7fc6a8" stroke-width="7"><path d="M286 156 C262 100 312 90 305 148"/><path d="M296 152 C300 98 352 112 314 158"/><path d="M304 160 C348 126 356 170 312 170"/></g>
+ <ellipse cx="294" cy="165" rx="20" ry="15" fill="#7fc6a8"/>
+ ${P('koklea',`<circle class="bagian" cx="304" cy="206" r="32" fill="#c7a6ee"/><path class="bagian" d="M292 177 C340 170 346 232 306 234 C272 234 276 188 308 190 C330 194 326 222 306 220 C292 218 292 202 306 203 C314 204 312 212 307 210" fill="none" stroke="#6b3fa6" stroke-width="4" stroke-linecap="round"/>${pin(5,282,268,297,228)}`)}
+ ${P('sarafT',`<path class="bagian" d="M326 188 Q354 172 392 150 L396 172 Q362 192 335 207Z" fill="#f6d04d" stroke="#b58a00" stroke-width="2"/>${pin(6,370,232,366,180)}`)}
+ ${tulis(64,308,'telinga luar')}${tulis(246,308,'tengah')}${tulis(340,308,'telinga dalam')}`);
+
+ART.hidung=()=>svg('Penampang hidung dilihat dari samping',
+ `<path d="M150 10 C120 40 128 80 122 106 C110 140 56 182 52 204 C48 228 78 232 100 230 C94 248 112 252 108 262 C98 276 112 284 116 286 C110 308 130 316 150 318 L380 318 L380 10Z" fill="#f8d0b2" stroke="#b9765a" stroke-width="3"/>
+ <path d="M160 14 H372 V82 Q290 66 210 96 Q160 90 160 14Z" fill="#f4b9c4"/>${tulis(322,32,'otak')}
+ ${P('rongga',`<path class="bagian" d="M82 214 C100 180 142 150 160 120 C190 92 270 96 300 130 C322 160 316 200 372 212 L372 244 C300 240 250 224 180 222 C140 220 120 226 108 218Z" fill="#8fd3f4"/><path d="M158 168 Q220 140 292 164 Q230 168 164 180Z M150 200 Q220 178 296 200 Q225 202 156 212Z" fill="#f0a08c"/>${pin(3,340,162,276,134)}`)}
+ ${P('lendir',`<path class="bagian" d="M82 214 C100 180 142 150 160 120 C190 92 270 96 300 130 C322 160 316 200 372 212" fill="none" stroke="#e8657a" stroke-width="9" stroke-linecap="round"/>${pin(4,150,70,156,128)}`)}
+ ${P('reseptor',`<path class="bagian" d="M186 106 Q225 95 268 108 L264 122 Q226 112 190 121Z" fill="#7a4fb5"/><path d="M196 118 v12 M210 114 v12 M224 113 v12 M238 114 v12 M252 117 v12" stroke="#7a4fb5" stroke-width="3" stroke-linecap="round"/>${pin(5,346,122,264,114)}`)}
+ ${P('sarafH',`<ellipse class="bagian" cx="228" cy="76" rx="48" ry="13" fill="#f6d04d" stroke="#b58a00" stroke-width="2"/><path class="bagian" d="M200 87 L196 104 M214 89 L212 100 M228 89 V99 M242 89 L244 101 M256 87 L260 105 M274 73 Q320 62 372 66" fill="none" stroke="#d9a400" stroke-width="5" stroke-linecap="round"/>${pin(6,330,96,298,68)}`)}
+ ${P('lubang',`<ellipse class="bagian" cx="98" cy="222" rx="22" ry="8" fill="#6e3322"/>${pin(1,60,270,92,228)}`)}
+ ${P('rambut',`<path class="bagian" d="M84 219 q8 -10 6 -22 M94 220 q6 -12 12 -20 M104 219 q2 -13 14 -19 M112 220 q8 -8 18 -9" fill="none" stroke="#3d2314" stroke-width="2.8" stroke-linecap="round"/>${pin(2,44,140,96,200)}`)}
+ <path d="M10 250 Q40 258 68 238 M12 276 Q56 280 82 244" fill="none" stroke="#2b8fc4" stroke-width="2" stroke-dasharray="5 5"/>${tulis(10,304,'udara & aroma','start')}`);
+
+ART.lidah=()=>{
+ let titik='';
+ for(let r=0;r<8;r++)for(let c=0;c<7;c++){const x=68+c*22+(r%2)*11,y=72+r*24;
+  if(((x-134)/78)**2+((y-152)/112)**2<.9 && Math.abs(x-134)>7)titik+=`<circle cx="${x}" cy="${y}" r="${r<2?5:3.4}" fill="#d9566b"/>`;}
+ return svg('Lidah tampak atas dan perbesaran kuncup pengecap',
+ `${P('papila',`<path class="bagian" d="M50 40 Q134 16 218 40 C232 110 226 190 200 244 C184 280 160 292 134 292 C108 292 84 280 68 244 C42 190 36 110 50 40Z" fill="#f58a9a" stroke="#b83d55" stroke-width="3"/><path d="M134 66 Q130 160 134 250" stroke="#d9566b" stroke-width="4" fill="none" stroke-linecap="round"/>${titik}${pin(1,24,120,72,132)}`)}
+ ${tulis(134,312,'ujung lidah')}
+ <circle cx="178" cy="160" r="13" fill="none" stroke="#14608c" stroke-width="2.5"/><path d="M186 149 L286 28 M186 171 L286 192" stroke="#14608c" stroke-width="1.5" stroke-dasharray="4 4"/>
+ <circle cx="308" cy="110" r="86" fill="#fff" stroke="#14608c" stroke-width="3"/>
+ <path d="M232 70 Q270 62 292 72 Q308 82 324 72 Q350 62 384 70 L386 150 Q308 214 230 150Z" fill="#ffc9d1"/>
+ ${P('kuncup',`<path class="bagian" d="M308 76 C268 96 270 148 308 158 C346 148 348 96 308 76Z" fill="#ffb04d" stroke="#a85d00" stroke-width="2.5"/><path d="M308 78 Q290 115 304 156 M308 78 Q326 115 312 156 M308 78 V157" stroke="#a85d00" stroke-width="2" fill="none"/><path d="M302 76 l-3 -10 M308 76 v-12 M314 76 l3 -10" stroke="#a85d00" stroke-width="2"/>${pin(2,368,42,326,96)}`)}
+ ${P('sarafL',`<path class="bagian" d="M296 155 Q294 180 270 204 M308 158 Q312 190 304 216 M320 155 Q326 184 350 200" fill="none" stroke="#d9a400" stroke-width="7" stroke-linecap="round"/>${pin(3,356,238,334,190)}`)}
+ ${tulis(308,18,'diperbesar')}
+ ${P('liur',`<g class="bagian" fill="#7fd0f5" stroke="#1c7fb0" stroke-width="2"><path d="M262 244 q20 28 0 36 q-20 -8 0 -36z"/><path d="M292 262 q14 20 0 26 q-14 -6 0 -26z"/></g>${pin(4,232,252,251,266)}`)}
+ ${tulis(280,310,'air liur')}`);
+};
+
+ART.kulit=()=>{
+ let lemak='';
+ for(let i=0;i<22;i++)lemak+=`<circle cx="${34+(i%11)*33+(i>10?14:0)}" cy="${i>10?290:262}" r="15" fill="#ffe27a" stroke="#d9a400"/>`;
+ return svg('Penampang lapisan kulit',
+ `${P('lemak',`<path class="bagian" d="M14 238 H386 V312 H14Z" fill="#fff0a8"/>${lemak}${pin(3,366,276)}`)}
+ ${P('dermis',`<path class="bagian" d="M14 128 Q44 106 76 128 T138 128 T200 128 T262 128 T324 128 T386 128 V240 H14Z" fill="#f4a8a0"/>${pin(2,366,184)}`)}
+ ${P('epidermis',`<path class="bagian" d="M14 80 H386 V128 Q355 150 324 128 T262 128 T200 128 T138 128 T76 128 T14 128Z" fill="#eec19c"/><path d="M14 80 H386 M14 92 H386" stroke="#b9855f" stroke-width="2"/>${pin(1,366,108)}`)}
+ ${P('rambutK',`<path class="bagian" d="M104 214 Q92 130 66 20" fill="none" stroke="#4a2c1a" stroke-width="6" stroke-linecap="round"/><ellipse class="bagian" cx="104" cy="214" rx="11" ry="15" fill="#8d5a3b"/>${pin(7,34,48,74,48)}`)}
+ ${P('keringat',`<path class="bagian" d="M180 212 c-26 0 -26 -30 0 -28 c30 2 24 34 -4 30 c-18 -4 -6 -24 8 -16 c10 8 -4 16 -10 8 M182 190 C170 160 196 140 178 120 C166 104 190 96 180 80" fill="none" stroke="#2b8fc4" stroke-width="6" stroke-linecap="round"/>${pin(4,142,222,164,208)}`)}
+ ${P('pori',`<ellipse class="bagian" cx="180" cy="80" rx="9" ry="4.5" fill="#6e3322"/><path class="bagian" d="M180 54 q10 14 0 19 q-10 -5 0 -19z" fill="#7fd0f5" stroke="#1c7fb0"/>${pin(5,180,26,180,52)}`)}
+ ${P('reseptorK',`<g class="bagian" fill="#c7a6ee" stroke="#5d3596" stroke-width="2.5"><ellipse cx="262" cy="146" rx="15" ry="21"/><ellipse cx="262" cy="146" rx="8" ry="13" fill="none"/><ellipse cx="262" cy="146" rx="3" ry="6" fill="none"/></g>${pin(6,298,46,268,130)}`)}
+ ${P('sarafK',`<path class="bagian" d="M262 167 C262 196 232 196 238 222 C242 236 290 226 386 232 M104 229 C130 246 190 226 238 222" fill="none" stroke="#d9a400" stroke-width="6" stroke-linecap="round"/>${pin(8,300,206,294,230)}`)}`);
+};
+
+ART.penjelajah=()=>{
+ const bulat=(x,y,e,w)=>`<circle cx="${x}" cy="${y}" r="38" fill="${w}"/><text x="${x}" y="${y+14}" font-size="38" text-anchor="middle">${e}</text>`;
+ return `<svg viewBox="0 0 640 260" role="img" aria-label="Anak penjelajah dikelilingi mata, telinga, hidung, lidah, dan tangan">
+ <path d="M0 232 Q160 192 330 224 T640 214 V260 H0Z" fill="#c9f2e1"/>
+ <path d="M96 140 Q170 40 320 36 Q470 40 544 140" fill="none" stroke="#4fb8ea" stroke-width="3" stroke-dasharray="2 12" stroke-linecap="round"/>
+ ${bulat(80,168,'👁️','#fff1b8')}${bulat(170,70,'👂','#ffddcb')}${bulat(320,40,'👃','#c9f2e1')}${bulat(470,70,'👅','#ffddcb')}${bulat(560,168,'✋','#fff1b8')}
+ <g transform="translate(320 98)">
+  <rect x="-44" y="68" width="22" height="46" rx="8" fill="#e2874a"/>
+  <path d="M-30 66 Q0 52 30 66 L34 114 H-34Z" fill="#7ccfae"/>
+  <path d="M-20 112 V142 M20 112 V142" stroke="#14608c" stroke-width="16" stroke-linecap="round"/>
+  <path d="M-28 76 L-52 104 M28 76 L56 62" stroke="#e8ae86" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="0" cy="34" r="32" fill="#e8ae86"/>
+  <path d="M-34 22 Q-30 -14 0 -14 Q30 -14 34 22Z" fill="#d9a64a"/><rect x="-46" y="18" width="92" height="9" rx="4.5" fill="#b9822c"/>
+  <circle cx="-11" cy="39" r="4" fill="#26170d"/><circle cx="11" cy="39" r="4" fill="#26170d"/>
+  <path d="M-12 50 Q0 62 12 50" fill="none" stroke="#7a3b2a" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="68" cy="50" r="18" fill="#bfe6fb" fill-opacity=".8" stroke="#14608c" stroke-width="6"/>
+ </g></svg>`;
+};
+/* ===== Data lima misi ===== */
+const MISI=[
+{id:'mata',ikon:'👁️',nama:'Mata',indera:'Indera Penglihatan',warna:'#fff1b8',
+ gambar:[
+  {tab:'Tampak depan',art:'mataDepan',bagian:[
+   ['alis','Alis mata','Membantu menghalangi keringat agar tidak masuk ke mata.'],
+   ['kelopak','Kelopak mata','Melindungi mata dan membantu menjaga kelembapannya.'],
+   ['bulu','Bulu mata','Membantu menghalangi debu dan kotoran.'],
+   ['sklera','Sklera','Bagian putih mata yang melindungi bagian dalam mata.'],
+   ['iris','Iris','Bagian berwarna pada mata. Iris mengatur besar kecilnya pupil.'],
+   ['pupil','Pupil','Lubang hitam di tengah iris, tempat cahaya masuk.']]},
+  {tab:'Bagian dalam',art:'mataDalam',bagian:[
+   ['sklera','Sklera','Bagian putih mata yang melindungi bagian dalam mata.'],
+   ['koroid','Koroid','Lapisan yang mengandung pembuluh darah dan memberi nutrisi pada mata.'],
+   ['retina','Retina','Menangkap cahaya dan mengubahnya menjadi sinyal saraf.'],
+   ['lensa','Lensa','Membantu memfokuskan cahaya agar jatuh pada retina.'],
+   ['saraf','Saraf optik','Mengirimkan informasi penglihatan ke otak.'],
+   ['kornea','Kornea','Lapisan bening di bagian depan mata yang dilewati cahaya.']]}],
+ contoh:['Membaca buku dan melihat papan tulis.','Mengenali warna lampu lalu lintas.','Melihat jalan agar tidak tersandung.'],
+ jaga:['Membaca di tempat yang terang.','Beri jarak sekitar 30 cm saat membaca.','Istirahatkan mata saat memakai HP atau menonton TV.','Jangan mengucek mata dengan tangan kotor.','Makan sayur dan buah, misalnya wortel dan pepaya.'],
+ kuis:[
+  ['Bagian mata yang menangkap cahaya dan mengubahnya menjadi sinyal saraf adalah …',['Retina','Alis mata','Bulu mata'],0,'Retina ada di bagian belakang mata dan bertugas menangkap cahaya.'],
+  ['Apa fungsi alis mata?',['Mencium bau','Menghalangi keringat masuk ke mata','Mengirim suara ke otak'],1,'Alis menahan keringat dari dahi agar tidak masuk ke mata.'],
+  ['Kebiasaan yang baik untuk mata adalah …',['Membaca di tempat gelap','Mengucek mata dengan tangan kotor','Membaca di tempat terang'],2,'Cahaya yang cukup membuat mata tidak cepat lelah.']]},
+{id:'telinga',ikon:'👂',nama:'Telinga',indera:'Indera Pendengaran',warna:'#ffddcb',
+ gambar:[{art:'telinga',bagian:[
+   ['daun','Daun telinga','Menangkap suara.'],
+   ['liang','Liang telinga','Menyalurkan suara menuju gendang telinga.'],
+   ['gendang','Gendang telinga','Bergetar ketika menerima suara.'],
+   ['tulang','Tulang pendengaran','Meneruskan getaran suara.'],
+   ['koklea','Rumah siput (koklea)','Membantu mengubah getaran menjadi sinyal saraf.'],
+   ['sarafT','Saraf pendengaran','Mengirimkan informasi suara ke otak.']]}],
+ contoh:['Mendengarkan penjelasan guru.','Mendengar klakson sehingga kita berhati-hati.','Menikmati lagu dan suara burung.'],
+ jaga:['Jangan memasukkan benda apa pun ke dalam telinga, termasuk cotton bud.','Bersihkan hanya bagian luar telinga dengan kain lembut.','Jangan mendengarkan suara terlalu keras.','Jangan berteriak di dekat telinga teman.','Periksa ke dokter jika telinga sakit.'],
+ kuis:[
+  ['Bagian telinga yang menangkap suara adalah …',['Daun telinga','Saraf pendengaran','Koklea'],0,'Daun telinga berada di luar dan bentuknya membantu menangkap suara.'],
+  ['Gendang telinga akan … ketika menerima suara.',['Berubah warna','Bergetar','Mengeluarkan air'],1,'Suara membuat gendang telinga bergetar, lalu getarannya diteruskan.'],
+  ['Cara menjaga telinga yang benar adalah …',['Mengorek telinga dengan lidi','Mendengar musik sangat keras','Tidak memasukkan benda ke dalam telinga'],2,'Benda yang dimasukkan bisa melukai liang dan gendang telinga.']]},
+{id:'hidung',ikon:'👃',nama:'Hidung',indera:'Indera Penciuman',warna:'#c9f2e1',
+ gambar:[{art:'hidung',bagian:[
+   ['lubang','Lubang hidung','Tempat keluar masuknya udara dan aroma.'],
+   ['rambut','Rambut hidung','Menyaring debu dan kotoran dari udara.'],
+   ['rongga','Rongga hidung','Ruang di dalam hidung yang dilewati udara.'],
+   ['lendir','Selaput lendir','Menjaga hidung tetap lembap dan menangkap kotoran.'],
+   ['reseptor','Ujung saraf pencium','Menangkap zat bau yang terbawa udara.'],
+   ['sarafH','Saraf pencium','Mengirimkan informasi bau ke otak.']]}],
+ contoh:['Mencium harumnya bunga.','Mengetahui makanan sudah basi dari baunya.','Mencium bau asap sehingga waspada terhadap kebakaran.'],
+ jaga:['Jangan memasukkan benda ke dalam hidung.','Pakai masker di tempat berdebu atau berasap.','Tutup hidung dan mulut dengan siku saat bersin.','Bersihkan hidung dengan lembut.','Jangan mencium zat yang tidak dikenal.'],
+ kuis:[
+  ['Rambut hidung berguna untuk …',['Menyaring debu dan kotoran','Mengecap rasa','Memfokuskan cahaya'],0,'Rambut hidung seperti saringan untuk udara yang kita hirup.'],
+  ['Informasi bau dikirim ke otak oleh …',['Daun telinga','Saraf pencium','Kelopak mata'],1,'Saraf pencium menghubungkan hidung dengan otak.'],
+  ['Saat berada di tempat berdebu, sebaiknya kita …',['Menghirup dalam-dalam','Memasukkan tisu ke hidung','Memakai masker'],2,'Masker membantu menahan debu agar tidak masuk ke hidung.']]},
+{id:'lidah',ikon:'👅',nama:'Lidah',indera:'Indera Pengecap',warna:'#ffd9e0',
+ gambar:[{art:'lidah',bagian:[
+   ['papila','Bintil lidah (papila)','Bintil-bintil kecil pada permukaan lidah. Di sinilah banyak kuncup pengecap berada.'],
+   ['kuncup','Kuncup pengecap','Menangkap rasa manis, asin, asam, pahit, dan gurih (umami). Ukurannya sangat kecil.'],
+   ['sarafL','Saraf pengecap','Mengirimkan informasi rasa ke otak.'],
+   ['liur','Air liur','Melarutkan makanan agar rasanya bisa dikenali. Air liur dibuat oleh kelenjar di sekitar mulut.']]}],
+ contoh:['Merasakan manisnya mangga matang.','Mengetahui sayur terlalu asin.','Mengenali makanan yang rasanya sudah tidak enak.'],
+ jaga:['Sikat gigi dan bersihkan lidah dengan lembut.','Jangan makan atau minum yang terlalu panas.','Minum air putih yang cukup.','Kurangi makanan yang terlalu pedas.','Jangan mencicipi benda yang tidak dikenal.'],
+ kuis:[
+  ['Bagian lidah yang menangkap rasa adalah …',['Kuncup pengecap','Sklera','Gendang telinga'],0,'Kuncup pengecap ada pada bintil-bintil lidah.'],
+  ['Rasa buah jeruk nipis adalah …',['Manis','Asam','Asin'],1,'Jeruk nipis rasanya asam.'],
+  ['Agar lidah tetap sehat, kita sebaiknya …',['Minum air yang masih sangat panas','Tidak pernah menyikat gigi','Membersihkan lidah dengan lembut'],2,'Lidah yang bersih membantu kita mengecap dengan baik.']]},
+{id:'kulit',ikon:'✋',nama:'Kulit',indera:'Indera Peraba',warna:'#dcefff',
+ gambar:[{art:'kulit',bagian:[
+   ['epidermis','Kulit ari (epidermis)','Lapisan paling luar yang melindungi tubuh dari kuman.'],
+   ['dermis','Kulit jangat (dermis)','Lapisan di bawah kulit ari, tempat ujung saraf, akar rambut, dan kelenjar keringat.'],
+   ['lemak','Lapisan lemak','Membantu menjaga tubuh tetap hangat dan meredam benturan.'],
+   ['keringat','Kelenjar keringat','Menghasilkan keringat yang membantu mendinginkan tubuh.'],
+   ['pori','Pori-pori','Lubang sangat kecil tempat keringat keluar.'],
+   ['reseptorK','Ujung saraf peraba','Merasakan sentuhan, tekanan, panas, dingin, dan nyeri.'],
+   ['rambutK','Rambut','Membantu melindungi kulit dan merasakan sentuhan halus.'],
+   ['sarafK','Saraf','Mengirimkan informasi rabaan ke otak.']]}],
+ contoh:['Merasakan dinginnya es batu.','Membedakan kain yang halus dan amplas yang kasar.','Segera menarik tangan saat menyentuh benda panas.'],
+ jaga:['Mandi dua kali sehari dengan sabun.','Cuci tangan sebelum makan.','Ganti pakaian yang basah atau berkeringat.','Lindungi kulit dari terik matahari.','Obati dan jaga kebersihan luka.'],
+ kuis:[
+  ['Lapisan kulit paling luar disebut …',['Epidermis (kulit ari)','Lapisan lemak','Retina'],0,'Epidermis adalah lapisan yang bisa kita sentuh langsung.'],
+  ['Kita bisa merasakan panas dan dingin karena adanya …',['Rambut hidung','Ujung saraf peraba','Tulang pendengaran'],1,'Ujung saraf di kulit menangkap rangsang suhu.'],
+  ['Cara menjaga kesehatan kulit adalah …',['Memakai baju basah','Jarang mandi','Mandi dengan sabun secara teratur'],2,'Mandi membersihkan keringat, debu, dan kuman.']]}
+];
+
+/* ===== Keadaan ===== */
+const KUNCI='petualangan-panca-indera';
+let S={nama:'',selesai:{},skor:null};
+try{Object.assign(S,JSON.parse(localStorage.getItem(KUNCI))||{})}catch(e){}
+const simpan=()=>{try{localStorage.setItem(KUNCI,JSON.stringify(S))}catch(e){}};
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const layar=$('#layar');
+const acak=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const PUJI=['Hebat! 🌟','Keren, penjelajah! 🎉','Tepat sekali! 👏','Luar biasa! 🏆'];
+const SEMANGAT=['Belum tepat, tidak apa-apa. 💪','Hampir! Ayo ingat-ingat lagi. 🌈','Jangan menyerah! 😊'];
+const pilih=a=>a[Math.floor(Math.random()*a.length)];
+const umpan=(el,ok,teks)=>{el.className='umpan'+(ok?'':' s');el.innerHTML=`<b>${ok?pilih(PUJI):pilih(SEMANGAT)}</b> ${teks}`};
+
+function tampil(html,atas=true){
+  layar.innerHTML=html;$('#atas').hidden=!atas;
+  $('#bintang').textContent=`⭐ ${Object.keys(S.selesai).length} / 5 misi`;
+  window.scrollTo(0,0);
+}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)HAL[b.dataset.go]()});
+
+/* ===== Halaman ===== */
+const HAL={
+awal(){
+  tampil(`<section class="card tengah hero">
+   <span class="label">IPAS • Kelas 3 SD</span>
+   <h1>Petualangan Panca Indera</h1>
+   <p class="tagline">Ayo Jelajahi Tubuh Kita dan Kenali Hebatnya Panca Indera!</p>
+   ${ART.penjelajah()}
+   <p><label for="nm">Siapa nama penjelajah hari ini? (boleh dikosongkan)</label><br><input id="nm" maxlength="30" autocomplete="off"></p>
+   <button class="utama" id="mulai">🚀 MULAI PETUALANGAN</button>
+  </section>`,false);
+  $('#nm').value=S.nama;
+  $('#mulai').onclick=()=>{
+    const n=$('#nm').value.trim();
+    if(n!==S.nama&&S.nama){S.selesai={};S.skor=null}
+    S.nama=n;simpan();HAL.tujuan();
+  };
+},
+tujuan(){
+  tampil(`<section class="card"><h2>🎯 Tujuan Pembelajaran</h2>
+   <p>Setelah mengikuti pembelajaran, murid diharapkan mampu:</p>
+   <ol class="tujuan"><li>Menyebutkan lima macam panca indera manusia.</li><li>Mengidentifikasi bagian-bagian panca indera.</li><li>Menjelaskan fungsi bagian-bagian panca indera.</li><li>Menjelaskan cara menjaga kesehatan panca indera.</li></ol>
+   <div class="baris"><button class="utama" data-go="peta">Buka Peta ➜</button></div></section>`);
+},
+peta(){
+  tampil(`<section class="card tengah"><h2>🗺️ Peta Petualangan</h2>
+   <p>Halo, penjelajah<b id="who"></b>! Selesaikan lima misi untuk mengumpulkan bintang.</p>
+   <div class="peta">${MISI.map((m,i)=>`<button class="misi" data-misi="${i}" style="background:${m.warna}">
+     <span class="ikon">${m.ikon}</span><span>Misi ${i+1}: ${m.nama}</span><small>${m.indera}</small>
+     <span class="status">${S.selesai[m.id]?'⭐ Selesai':'Mulai jelajah'}</span></button>`).join('')}</div>
+   <div class="baris"><button data-go="cocok">🧩 Cocokkan Benda</button><button class="utama" data-go="kuis">🏆 Kuis Tantangan</button><button data-go="tujuan">🎯 Tujuan</button></div>
+   </section>`);
+  $('#who').textContent=S.nama?' '+S.nama:'';
+  $$('[data-misi]').forEach(b=>b.onclick=()=>misi(+b.dataset.misi,0));
+},
+cocok(){
+  tampil(`<section class="card"><h2>🧩 Benda dan Indera</h2><p>Ketuk sebuah benda, lalu ketuk indera yang paling cocok.</p><div id="area"></div></section>`);
+  pasangkan($('#area'),[['🌈','Melihat pelangi','👁️ Mata'],['🔔','Bunyi lonceng','👂 Telinga'],['🌹','Harum bunga','👃 Hidung'],['🍬','Manisnya permen','👅 Lidah'],['🧊','Dinginnya es batu','✋ Kulit']],
+   ()=>{$('#area').insertAdjacentHTML('beforeend','<div class="baris"><button class="utama" data-go="peta">Kembali ke Peta</button></div>')});
+},
+kuis(){mulaiKuis()}
+};
+
+/* ===== Misi ===== */
+function misi(i,tahap){
+  const m=MISI[i];
+  const nama=['🔍 Jelajahi','🏡 Sehari-hari','🎮 Ayo Coba','📝 Kuis Misi'];
+  tampil(`<section class="card"><h2>${m.ikon} Misi ${i+1}: ${m.nama} – ${m.indera}</h2>
+   <nav class="langkah">${nama.map((n,k)=>`<button data-t="${k}" ${k===tahap?'aria-current="step"':''}>${n}</button>`).join('')}</nav>
+   <div id="isi"></div></section>`);
+  $$('[data-t]').forEach(b=>b.onclick=()=>misi(i,+b.dataset.t));
+  const isi=$('#isi');
+  [jelajah,sehari,coba,kuisMisi][tahap](m,i,isi);
+}
+const lanjut=(isi,teks,fn)=>{const d=document.createElement('div');d.className='baris';d.innerHTML=`<button class="utama">${teks}</button>`;d.firstChild.onclick=fn;isi.appendChild(d)};
+
+function jelajah(m,i,isi){
+  const lihat=m.gambar.map(()=>new Set());
+  const gambarKe=g=>{
+    const G=m.gambar[g];
+    isi.innerHTML=`${m.gambar.length>1?`<div class="baris" style="margin:0 0 12px">${m.gambar.map((x,k)=>`<button data-g="${k}" style="${k===g?'background:#ffd54a':''}">${x.tab}</button>`).join('')}</div>`:''}
+     <p>👆 Ketuk bagian gambar atau angkanya untuk mengetahui nama dan fungsinya.</p>
+     <div class="jelajah"><div class="gambar">${ART[G.art]()}</div>
+     <div><div class="info" aria-live="polite"><h3>Ayo ketuk!</h3><p>Penjelasan akan muncul di sini.</p></div>
+     <div class="chips">${G.bagian.map((b,k)=>`<button data-c="${b[0]}">${k+1}. ${b[1]}</button>`).join('')}</div>
+     <p class="hitung"></p></div></div>`;
+    const hitung=()=>isi.querySelector('.hitung').textContent=`🔎 Sudah dijelajahi: ${lihat[g].size} dari ${G.bagian.length} bagian`;
+    const buka=id=>{
+      const k=G.bagian.findIndex(b=>b[0]===id);if(k<0)return;
+      const b=G.bagian[k];lihat[g].add(id);
+      isi.querySelector('.info').innerHTML=`<h3>${k+1}. ${b[1]}</h3><p>${b[2]}</p>`;
+      isi.querySelectorAll('[data-part]').forEach(e=>e.classList.toggle('aktif',e.dataset.part===id));
+      isi.querySelectorAll('[data-c]').forEach(e=>{e.classList.toggle('aktif',e.dataset.c===id);e.classList.toggle('dilihat',lihat[g].has(e.dataset.c))});
+      hitung();
+    };
+    isi.querySelectorAll('[data-part]').forEach(e=>{
+      const b=G.bagian.find(x=>x[0]===e.dataset.part);if(b)e.setAttribute('aria-label',b[1]);
+      e.addEventListener('click',ev=>{ev.stopPropagation();buka(e.dataset.part)});
+      e.addEventListener('keydown',ev=>{if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();buka(e.dataset.part)}});
+    });
+    isi.querySelectorAll('[data-c]').forEach(e=>e.onclick=()=>buka(e.dataset.c));
+    isi.querySelectorAll('[data-g]').forEach(e=>e.onclick=()=>gambarKe(+e.dataset.g));
+    hitung();
+    if(g<m.gambar.length-1)lanjut(isi,'Lihat bagian dalam ➜',()=>gambarKe(g+1));
+    else lanjut(isi,'Lanjut ➜',()=>misi(i,1));
+  };
+  gambarKe(0);
+}
+
+function sehari(m,i,isi){
+  isi.innerHTML=`<div class="dua"><div class="kotak"><h3>🏡 Dalam kehidupan sehari-hari</h3><ul>${m.contoh.map(x=>`<li>${x}</li>`).join('')}</ul></div>
+   <div class="kotak p"><h3>💙 Cara menjaga ${m.nama.toLowerCase()}</h3><ul>${m.jaga.map(x=>`<li>${x}</li>`).join('')}</ul></div></div>
+   ${m.id==='lidah'?'<p class="catatan">Tahukah kamu? Semua daerah lidah yang memiliki kuncup pengecap bisa merasakan berbagai rasa, bukan hanya satu rasa saja.</p>':''}`;
+  lanjut(isi,'Ayo Coba ➜',()=>misi(i,2));
+}
+
+/* ===== Aktivitas ===== */
+/* Tebak beruntun: tiap ronde [tampilan, pertanyaan, pilihan[], indeks benar, penjelasan, suara?] */
+function ronde(el,daftar,selesai){
+  let n=0;
+  const gambar=()=>{
+    const r=daftar[n];
+    el.innerHTML=`<p class="catatan">Tantangan ${n+1} dari ${daftar.length}</p>${r[0]?`<div class="besar">${r[0]}</div>`:''}
+     ${r[5]?'<div class="baris"><button class="utama" id="putar">🔊 Putar Suara</button></div>':''}
+     <p class="soal tengah">${r[1]}</p><div class="pilihan">${r[2].map((p,k)=>`<button data-k="${k}">${p}</button>`).join('')}</div>
+     <div class="umpan" aria-live="polite"></div>`;
+    if(r[5])el.querySelector('#putar').onclick=()=>bunyi(r[5]);
+    el.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{
+      const ok=+b.dataset.k===r[3];
+      b.classList.add(ok?'benar':'salah');
+      if(!ok){b.disabled=true;umpan(el.querySelector('.umpan'),false,'Coba pilih jawaban lain.');return}
+      el.querySelectorAll('[data-k]').forEach(x=>x.disabled=true);
+      umpan(el.querySelector('.umpan'),true,r[4]);
+      lanjut(el,n<daftar.length-1?'Tantangan berikutnya ➜':'Selesai ✔',()=>{n++;n<daftar.length?gambar():selesai()});
+    });
+  };
+  gambar();
+}
+
+/* Suara dibuat langsung oleh peramban (tanpa berkas audio) */
+let AC;
+function bunyi(jenis){
+  try{
+    AC=AC||new (window.AudioContext||window.webkitAudioContext)();AC.resume();
+    const t=AC.currentTime+.05;
+    const nada=(f,mulai,lama,tipe='sine',vol=.25,f2)=>{const o=AC.createOscillator(),g=AC.createGain();o.type=tipe;o.frequency.setValueAtTime(f,t+mulai);
+      if(f2)o.frequency.exponentialRampToValueAtTime(f2,t+mulai+lama);
+      g.gain.setValueAtTime(vol,t+mulai);g.gain.exponentialRampToValueAtTime(.001,t+mulai+lama);o.connect(g).connect(AC.destination);o.start(t+mulai);o.stop(t+mulai+lama)};
+    if(jenis==='bel'){[0,.7].forEach(s=>{nada(880,s,1);nada(2100,s,.6,'sine',.1)})}
+    if(jenis==='drum'){[0,.35,.7,.88,1.1].forEach(s=>nada(150,s,.25,'sine',.9,45))}
+    if(jenis==='sirene'){[0,1].forEach(s=>{nada(700,s,.5,'triangle');nada(950,s+.5,.5,'triangle')})}
+    if(jenis==='hujan'){const buf=AC.createBuffer(1,AC.sampleRate*2.5,AC.sampleRate),d=buf.getChannelData(0);
+      for(let i=0;i<d.length;i++)d[i]=(Math.random()*2-1)*.12+(Math.random()<.002?(Math.random()-.5):0);
+      const s=AC.createBufferSource(),f=AC.createBiquadFilter();f.type='highpass';f.frequency.value=900;s.buffer=buf;s.connect(f).connect(AC.destination);s.start(t)}
+  }catch(e){alertSuara()}
+}
+const alertSuara=()=>{const u=$('#isi .umpan');if(u){u.className='umpan s';u.textContent='Suara tidak bisa diputar di perangkat ini. Guru bisa menirukan bunyinya.'}};
+
+const KELAS={
+ mata:'Tutup matamu sebentar, lalu buka. Sebutkan 3 benda berwarna biru yang kamu lihat di kelas.',
+ telinga:'Diam selama 20 detik dengan mata tertutup. Sebutkan suara apa saja yang kamu dengar.',
+ hidung:'Bersama guru, tebak aroma kopi, jeruk, dan sabun dengan mata tertutup. Kibaskan aroma ke arah hidung, jangan dihirup terlalu dekat.',
+ lidah:'Bersama guru, cicipi sedikit gula, garam, dan perasan jeruk dengan sendok bersih masing-masing. Beri tahu guru jika punya alergi.',
+ kulit:'Masukkan beberapa benda aman ke dalam kantong (spons, batu halus, kain). Tebak dengan meraba tanpa melihat.'
+};
+
+function coba(m,i,isi){
+  isi.innerHTML=`<div id="main"></div><div class="kotak k" style="margin-top:16px"><h3>🧪 Coba juga di kelas</h3><p style="margin:0">${KELAS[m.id]}</p></div>`;
+  const el=$('#main');
+  const habis=()=>{el.innerHTML='<div class="umpan"><b>Aktivitas selesai! 🎉</b> Kamu siap mengerjakan kuis misi.</div>';lanjut(el,'Kuis Misi ➜',()=>misi(i,3))};
+  if(m.id==='mata'){
+    const set=[['🍎','🍅'],['🐱','🐯'],['🌕','🌝'],['🌲','🌳']];let n=0;
+    const g=()=>{const[a,b]=set[n],x=Math.floor(Math.random()*16);
+      el.innerHTML=`<p class="soal tengah">Mata Jeli ${n+1}/${set.length}: temukan satu gambar yang berbeda!</p><div class="grid-mata">${Array.from({length:16},(_,k)=>`<button data-k="${k}">${k===x?b:a}</button>`).join('')}</div><div class="umpan"></div>`;
+      el.querySelectorAll('[data-k]').forEach(t=>t.onclick=()=>{
+        if(+t.dataset.k!==x){umpan(el.querySelector('.umpan'),false,'Amati satu per satu, ya.');return}
+        el.querySelectorAll('[data-k]').forEach(z=>z.disabled=true);t.style.background='#c9f2e1';
+        umpan(el.querySelector('.umpan'),true,'Matamu sangat teliti.');
+        lanjut(el,'Lanjut ➜',()=>{n++;n<set.length?g():habis()});
+      })};g();
+  }
+  if(m.id==='telinga')ronde(el,[['bel','🔔 Lonceng'],['drum','🥁 Drum'],['hujan','🌧️ Hujan'],['sirene','🚑 Sirene']].map((s,k,a)=>
+    ['👂','Dengarkan. Suara apakah ini?',a.map(x=>x[1]),k,`Itu suara ${s[1].slice(s[1].indexOf(' ')+1).toLowerCase()}. Telingamu menangkapnya dengan baik.`,s[0]]).sort(()=>Math.random()-.5),habis);
+  if(m.id==='hidung')ronde(el,[
+    ['🕵️','Aku harum dan segar. Kulitku berwarna oranye saat dikupas. Aroma apa aku?',['🌸 Bunga','🍊 Jeruk','🐟 Ikan'],1,'Hidung mengenali aroma segar jeruk.'],
+    ['🕵️','Aromaku khas. Aku bubuk cokelat tua yang diseduh dengan air panas oleh orang dewasa di pagi hari.',['☕ Kopi','🧼 Sabun','🍌 Pisang'],0,'Aroma kopi mudah dikenali hidung.'],
+    ['🕵️','Tiba-tiba tercium bau gosong dari dapur. Apa yang sebaiknya kamu lakukan?',['Diam saja','Segera memberi tahu orang dewasa','Menutup mata'],1,'Hidung membantu kita mengetahui adanya bahaya.']],habis);
+  if(m.id==='lidah'){const R=['🍯 Manis','🧂 Asin','🍋 Asam','☕ Pahit','🍲 Gurih'];
+    ronde(el,[['🍭','Apa rasa permen?',R,0,'Permen rasanya manis.'],['🐟','Apa rasa ikan asin?',R,1,'Ikan asin diawetkan dengan garam.'],['🍋','Apa rasa lemon?',R,2,'Lemon rasanya asam.'],['🥬','Apa rasa daun pepaya?',R,3,'Daun pepaya terkenal pahit.'],['🍜','Apa rasa kuah kaldu ayam?',R,4,'Kaldu memberi rasa gurih (umami).']],habis);}
+  if(m.id==='kulit'){const R=['Kasar','Halus','Panas','Dingin'];
+    ronde(el,[['🪨','Bagaimana rasanya permukaan batu karang?',R,0,'Batu karang terasa kasar.'],['🪶','Bagaimana rasanya bulu ayam yang bersih?',R,1,'Bulu terasa halus dan lembut.'],['🍵','Bagaimana rasanya gelas berisi teh yang baru diseduh?',R,2,'Panas! Hati-hati saat memegangnya.'],['🧊','Bagaimana rasanya es batu?',R,3,'Es batu terasa dingin.']],habis);}
+}
+
+/* ===== Kuis misi ===== */
+function kuisMisi(m,i,isi){
+  jalankan(isi,m.kuis.map(q=>({jenis:'pg',s:q[0],p:q[1],k:q[2],j:q[3]})),(benar,total)=>{
+    S.selesai[m.id]=true;simpan();
+    $('#bintang').textContent=`⭐ ${Object.keys(S.selesai).length} / 5 misi`;
+    const semua=Object.keys(S.selesai).length===5;
+    isi.innerHTML=`<div class="tengah"><div class="besar">⭐</div><h3>Misi ${m.nama} selesai!</h3><p>Jawaban benar: <b>${benar} dari ${total}</b>. ${benar===total?'Sempurna!':'Kamu boleh mencoba lagi agar makin paham.'}</p></div>`;
+    lanjut(isi,'🔁 Ulangi Kuis',()=>misi(i,3));
+    if(i<4)lanjut(isi,`Misi berikutnya: ${MISI[i+1].nama} ➜`,()=>misi(i+1,0));
+    lanjut(isi,semua?'🏆 Kuis Tantangan':'🗺️ Kembali ke Peta',()=>semua?HAL.kuis():HAL.peta());
+  });
+}
+
+/* ===== Mesin soal ===== */
+function pasangkan(el,pasangan,selesai){
+  let pilihKiri=null,sisa=pasangan.length,salah=0;
+  el.innerHTML=`<div class="pasang"><div>${acak(pasangan.map((p,k)=>`<button data-a="${k}"><span class="e">${p[0]}</span>${p[1]}</button>`)).join('')}</div>
+   <div>${acak(pasangan.map((p,k)=>`<button data-b="${k}">${p[2]}</button>`)).join('')}</div></div><div class="umpan" aria-live="polite"></div>`;
+  const u=el.querySelector('.umpan');
+  el.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{el.querySelectorAll('[data-a]').forEach(x=>x.classList.remove('pilih'));b.classList.add('pilih');pilihKiri=b});
+  el.querySelectorAll('[data-b]').forEach(b=>b.onclick=()=>{
+    if(!pilihKiri){umpan(u,false,'Pilih dulu gambar di sebelah kiri.');return}
+    el.querySelectorAll('.salah').forEach(x=>x.classList.remove('salah'));
+    if(pilihKiri.dataset.a===b.dataset.b){
+      [pilihKiri,b].forEach(x=>{x.disabled=true;x.classList.remove('pilih');x.classList.add('benar')});
+      umpan(u,true,`${pasangan[b.dataset.b][1]} cocok dengan ${pasangan[b.dataset.b][2]}.`);
+      pilihKiri=null;if(--sisa===0)selesai(salah);
+    }else{salah++;b.classList.add('salah');umpan(u,false,'Pikirkan bagian tubuh mana yang bekerja, lalu coba lagi.')}
+  });
+}
+
+function jalankan(el,soal,selesai){
+  let n=0,benar=0;
+  const total=soal.reduce((a,q)=>a+(q.jenis==='cocok'?q.pasangan.length:1),0);
+  const g=()=>{
+    const q=soal[n];
+    el.innerHTML=`<p class="catatan">Soal ${n+1} dari ${soal.length}${q.label?' • '+q.label:''}</p><div class="bar"><i style="width:${n/soal.length*100}%"></i></div>
+     <p class="soal">${q.s}</p><div id="jawab"></div>`;
+    const j=el.querySelector('#jawab');
+    const next=()=>lanjut(el,n<soal.length-1?'Soal berikutnya ➜':'Lihat hasil ➜',()=>{n++;n<soal.length?g():selesai(benar,total)});
+    if(q.jenis==='cocok'){pasangkan(j,q.pasangan,salah=>{benar+=Math.max(0,q.pasangan.length-salah);next()});return}
+    j.innerHTML=`<div class="pilihan">${q.p.map((p,k)=>`<button data-k="${k}">${p}</button>`).join('')}</div><div class="umpan" aria-live="polite"></div>`;
+    j.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{
+      const ok=+b.dataset.k===q.k;if(ok)benar++;
+      j.querySelectorAll('[data-k]').forEach(x=>{x.disabled=true;if(+x.dataset.k===q.k)x.classList.add('benar')});
+      if(!ok)b.classList.add('salah');
+      umpan(j.querySelector('.umpan'),ok,ok?q.j:`Jawaban yang tepat: <b>${q.p[q.k]}</b>. ${q.j}`);
+      next();
+    });
+  };
+  g();
+}
+
+/* ===== Kuis Tantangan ===== */
+const PG=(s,p,k,j)=>({jenis:'pg',label:'Pilihan ganda',s,p,k,j});
+const BS=(s,b,j)=>({jenis:'pg',label:'Benar atau salah',s,p:['✅ Benar','❌ Salah'],k:b?0:1,j});
+const AKHIR=[
+ PG('Indera yang digunakan untuk melihat adalah …',['Telinga','Mata','Kulit','Lidah'],1,'Mata adalah indera penglihatan.'),
+ PG('Bagian mata yang memfokuskan cahaya agar jatuh pada retina adalah …',['Lensa','Alis','Sklera','Bulu mata'],0,'Lensa mengatur agar bayangan jatuh tepat di retina.'),
+ PG('Urutan perjalanan suara yang benar adalah …',['Koklea – daun telinga – gendang telinga','Daun telinga – liang telinga – gendang telinga','Gendang telinga – daun telinga – liang telinga'],1,'Suara ditangkap daun telinga, lewat liang, lalu menggetarkan gendang telinga.'),
+ PG('Bagian hidung yang menyaring debu adalah …',['Saraf pencium','Rambut hidung','Retina','Kuncup pengecap'],1,'Rambut hidung menahan debu dan kotoran.'),
+ PG('Ani mencicipi sayur dan terasa asin. Indera yang ia gunakan adalah …',['Hidung','Kulit','Lidah','Mata'],2,'Lidah adalah indera pengecap.'),
+ BS('Kulit dapat merasakan panas dan dingin.',true,'Di kulit ada ujung saraf peraba.'),
+ BS('Telinga boleh dikorek dengan benda tajam.',false,'Benda tajam bisa melukai gendang telinga.'),
+ BS('Saraf optik mengirimkan informasi penglihatan ke otak.',true,'Dari retina, sinyal dibawa saraf optik ke otak.'),
+ BS('Membaca sambil tiduran di tempat gelap baik untuk mata.',false,'Itu membuat mata cepat lelah. Bacalah sambil duduk di tempat terang.'),
+ {jenis:'cocok',label:'Mencocokkan gambar',s:'Cocokkan gambar dengan indera yang digunakan.',pasangan:[['📺','Menonton','👁️ Mata'],['🎵','Mendengar lagu','👂 Telinga'],['🌸','Mencium bunga','👃 Hidung'],['🍦','Mengecap es krim','👅 Lidah'],['🧸','Meraba boneka','✋ Kulit']]},
+ {jenis:'cocok',label:'Mencocokkan bagian',s:'Cocokkan bagian tubuh dengan fungsinya.',pasangan:[['👁️','Retina','Menangkap cahaya'],['👂','Gendang telinga','Bergetar menerima suara'],['👃','Rambut hidung','Menyaring debu'],['👅','Kuncup pengecap','Menangkap rasa'],['✋','Kelenjar keringat','Menghasilkan keringat']]}
+];
+function mulaiKuis(){
+  tampil(`<section class="card"><h2>🏆 Kuis Tantangan Panca Indera</h2><div id="isi"></div></section>`);
+  const isi=$('#isi');
+  jalankan(isi,AKHIR,(benar,total)=>{
+    const nilai=Math.round(benar/total*100);S.skor=nilai;simpan();
+    const gelar=nilai>=85?'Penjelajah Hebat':nilai>=70?'Penjelajah Tangguh':'Penjelajah Pantang Menyerah';
+    isi.innerHTML=`<div class="tengah"><div class="besar">${nilai>=70?'🏆':'🌱'}</div><h3>Nilaimu: ${nilai}</h3>
+     <p>${benar} dari ${total} poin. ${nilai>=85?'Hebat sekali, kamu sangat mengenal panca indera!':nilai>=70?'Bagus! Sedikit lagi menuju sempurna.':'Terus semangat! Jelajahi lagi misinya, lalu coba kuis sekali lagi.'}</p>
+     <div class="sertifikat"><p>Piagam Petualangan Panca Indera diberikan kepada</p><p class="nama" id="nmS"></p><p>sebagai <b>${gelar}</b></p><p>👁️ 👂 👃 👅 ✋</p></div></div>`;
+    $('#nmS').textContent=S.nama||'Sang Penjelajah';
+    lanjut(isi,'🔁 Ulangi Kuis',mulaiKuis);
+    lanjut(isi,'🗺️ Kembali ke Peta',()=>HAL.peta());
+  });
+}
+
+HAL.awal();
+
+</script>
+</body>
+</html>
